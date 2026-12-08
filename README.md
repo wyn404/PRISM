@@ -18,7 +18,7 @@ Finally, comprehensive experiments on classification and forecasting benchmarks 
 At the same time, PRISM maintains low computational complexity, requiring substantially fewer FLOPs and enabling faster inference.
 The code is available at https://github.com/wyn404/PRISM.
 
-<img src="./misc/model.png" alt="PRISM Architecture" style="width: 85%;" />
+<img src="./misc/model.png" alt="PRISM Architecture" style="width: 95%;" />
 
 ## Datasets
 
@@ -34,7 +34,7 @@ Forecasting datasets are available at [TimesNet](https://github.com/thuml/Time-S
 
 ## Citation
 
-If you find this code useful for your research, please cite our paper [PRISM: Towards Efficient and Powerful Multivariate Time Series Modeling via Frequency-Aware Partial Mixing](https://dl.acm.org/doi/10.1145/3770855.3817943).
+If you find this code useful for your research, please cite our paper [PRISM: Towards Efficient and Powerful Multivariate Time Series Modeling via Frequency-Aware Partial Mixing](https://arxiv.org/pdf/2612.10454).
 
 
 ```bibtex
