@@ -38,6 +38,12 @@ If you find this code useful for your research, please cite our paper [PRISM: To
 
 
 ```bibtex
+@article{wang2026prism,
+  title={PRISM: Towards Efficient and Powerful Multivariate Time Series Modeling via Frequency-Aware Partial Mixing},
+  author={Wang, Yining and Han, Fujun and Li, Ke and Dai, Shicheng and Yu, Longfei and Peng, Zhaohui},
+  journal={arXiv preprint arXiv:2612.10454},
+  year={2026}
+}
 ```
 
 ## Acknowledgements
